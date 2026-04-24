@@ -31,6 +31,7 @@ security-log-analyzer/
 │   ├── analyzer.py       # Analiza i agregacja danych per IP
 │   └── reporter.py       # Formatowanie i wyświetlanie raportu
 ├── main.py               # Punkt wejścia aplikacji (CLI)
+├── .gitignore
 ├── logs.txt              # Przykładowy plik z logami
 ├── requirements.txt      # Zależności (tylko narzędzia dev)
 └── README.md

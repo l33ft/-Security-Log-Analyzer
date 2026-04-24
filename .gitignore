@@ -1,0 +1,32 @@
+# Środowisko wirtualne
+.venv/
+venv/
+env/
+
+# Bajtkod Pythona
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Mypy / typowanie
+.mypy_cache/
+.dmypy.json
+
+# Pytest / pokrycie kodu
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Logi i dane tymczasowe
+*.log
+*.tmp
+
+# Systemy plików
+.DS_Store
+Thumbs.db

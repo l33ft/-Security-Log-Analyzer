@@ -1,0 +1,16 @@
+# Security Log Analyzer nie wymaga zewnętrznych bibliotek —
+# korzysta wyłącznie ze standardowej biblioteki Pythona (Python 3.10+).
+#
+# Poniższe pakiety są opcjonalne i służą wyłącznie do developmentu:
+
+# Linting i formatowanie
+pylint>=3.0.0
+flake8>=7.0.0
+black>=24.0.0
+
+# Typowanie
+mypy>=1.9.0
+
+# Testy jednostkowe
+pytest>=8.0.0
+pytest-cov>=5.0.0
